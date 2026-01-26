@@ -21,7 +21,7 @@
         <!-- SonarQube -->
         <sonar.host.url>http://52.23.202.109:9000</sonar.host.url>
         <!-- USE TOKEN ONLY (replace value) -->
-        <sonar.login>SONAR_TOKEN_HERE</sonar.login>
+        <sonar.login>sqa_50c5df00c307bc34aabf7a75cc7bf6a0f76b2b2b</sonar.login>
 
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
